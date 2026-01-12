@@ -191,3 +191,4 @@ cv2.destroyAllWindows()
 plt.ioff()
 plt.close()
 print("Cleanup done, exiting app.py")
+#https://github.com/Deadline4440/clone_tracker.py
